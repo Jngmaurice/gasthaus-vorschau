@@ -1,0 +1,4 @@
+# Entwurf: vor dem Livegang auf 'Allow: /' umstellen (README)
+User-agent: *
+Disallow: /
+Sitemap: https://www.pfaelzerwald-waldesruhe.de/sitemap.xml
